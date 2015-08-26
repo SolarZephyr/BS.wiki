@@ -14,9 +14,16 @@ Target Platform: PC/Mac, Possibly mobile platforms.
 Visual Style: Generic blocky 'grid-like' textures with icons for all ships and markers.
 Audio style: Possibly stock firing and explosion sounds for 'hits' and a splashing sound for 'misses'.
 
-#3
+#Game screen and flow
+When the program boots, a short intro will be played before the main menu is displayed. 
+From here, players can access the game, options, highscores, help and credits. 
+In the game screen, players can either quit back to the main menu, or access the highscores once they
+get a game over.
 
-#4
+#User interface
+The main menu will consist of various options, accessible from the keyboard. These include "Start", 
+"Options", "High scores", "Help" and "Quit". The game screen will show a single player's grid at a time, 
+allowing them to first setup their fleet, then to target their opponents' fleet.
 
 #5
 
