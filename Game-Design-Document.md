@@ -19,7 +19,7 @@ When the ![Game flow](images/GameFlow.png)boots, a short intro will be played be
 From here, players can access the game, options, highscores, help and credits. 
 In the game screen, players can either quit back to the main menu, or access the highscores once they
 get a game over.
-[[images/GameFlow.png]]
+[[GameFlow.png]]
 
 #User interface
 The main menu will consist of various options, accessible from the keyboard. These include "Start", 
