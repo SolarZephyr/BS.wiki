@@ -8,18 +8,18 @@ Daniel Raberts (100588632)
 
 # Overview of the gameplay.
 
-Battleships is a [[GameFlow.png]] based strategy game for one or two players, players take turns 'attacking' each other, attempting to sink all of the enemy's ships.
+Battleships is a ship based strategy game for one or two players, players take turns 'attacking' each other, attempting to sink all of the enemy's ships.
 
 Target Platform: PC/Mac, Possibly mobile platforms.
 Visual Style: Generic blocky 'grid-like' textures with icons for all ships and markers.
 Audio style: Possibly stock firing and explosion sounds for 'hits' and a splashing sound for 'misses'.
 
 #Game screen and flow
-When the ![Game flow](images/GameFlow.png)boots, a short intro will be played before the main menu is displayed. 
+When the boots, a short intro will be played before the main menu is displayed. 
 From here, players can access the game, options, highscores, help and credits. 
 In the game screen, players can either quit back to the main menu, or access the highscores once they
 get a game over.
-[[GameFlow.png]]
+![meow](test.jpg)
 
 #User interface
 The main menu will consist of various options, accessible from the keyboard. These include "Start", 
