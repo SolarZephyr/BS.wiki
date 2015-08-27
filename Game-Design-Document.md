@@ -15,7 +15,7 @@ Visual Style: Generic blocky 'grid-like' textures with icons for all ships and m
 Audio style: Possibly stock firing and explosion sounds for 'hits' and a splashing sound for 'misses'.
 
 #Game screen and flow
-When the program boots, a short intro will be played before the main menu is displayed. 
+When the ![Game flow](images/GameFlow.png)boots, a short intro will be played before the main menu is displayed. 
 From here, players can access the game, options, highscores, help and credits. 
 In the game screen, players can either quit back to the main menu, or access the highscores once they
 get a game over.
