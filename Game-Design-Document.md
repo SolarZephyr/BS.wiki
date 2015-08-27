@@ -19,8 +19,8 @@ When the boots, a short intro will be played before the main menu is displayed.
 From here, players can access the game, options, highscores, help and credits. 
 In the game screen, players can either quit back to the main menu, or access the highscores once they
 get a game over.
-![meow](test.jpg)
 ![Game flow](Game_flow.PNG)
+
 #User interface
 The main menu will consist of various options, accessible from the keyboard. These include "Start", 
 "Options", "High scores", "Help" and "Quit". The game screen will show a single player's grid at a time, 
