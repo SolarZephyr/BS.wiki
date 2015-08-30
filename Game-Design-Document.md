@@ -39,19 +39,4 @@ a sound of a ship taking damage, a ship being destroyed and a missile striking w
 
 
 
-# Upload to Github Details
 
-
-git checkout -b add-Name
-
-git commit -am "What has been changed"
-
-git push -u origin add-Name
-
-git checkout master
-
-git pull
-
-git merge add-name
-
-git push
