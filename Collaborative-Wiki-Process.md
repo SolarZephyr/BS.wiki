@@ -26,4 +26,7 @@ Step 8: Merge local branch with your modified branch.
 `git merge exampleBranchName`
 
 Step 9: Push everything to be on the wiki.  
-`git push`
+`git push`  
+
+
+Note: If you're modifying a page that no one else is, it is completely fine to just use the edit tools provided online, they are much more intuitive and allow for quick modification.
